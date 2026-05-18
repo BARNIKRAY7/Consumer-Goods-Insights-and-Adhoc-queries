@@ -1,18 +1,4 @@
 # Consumer-Goods-Domain-Insights-and-Adhoc-queries
-
-- [Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMTQ4N2JiM2ItZjFkZC00NjdiLTlhNGMtNGUzNTJiNTlmNGM4IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
-
-  
-## Table of Contents
-- [Project Overview](https://github.com/mythilyram/Consumer-Goods-Insights-and-Adhoc-queries/edit/main/README.md#project-overview)
-- 
-- [Quick Introduction](https://github.com/mythilyram/Consumer-Goods-Insights-and-Adhoc-queries/blob/main/README.md#quick-introduction)
-  - Product
-  - Customer
-  - Region, Market
-  - Data Model
-- [Adhoc Questions](https://github.com/mythilyram/Consumer-Goods-Insights-and-Adhoc-queries/blob/main/README.md#ad-hoc-questions)
-
 ## Project Overview:
 
 Provide Insights to Management in the Consumer Goods Domain.
