@@ -18,9 +18,9 @@ Atliq Hardware, a global computer hardware manufacturer, needs better data insig
 ## Tool Used:
 
 - MySQL
-- Power BI
+- Tableau
 - PowerPoint
-- Youtube
+  
 
  ## Quick Introduction 
  
